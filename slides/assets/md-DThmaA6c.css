@@ -1,0 +1,11 @@
+
+.ft-media[data-v-b63d337b] { display: block; width: 100%;
+}
+.ft-buttons[data-v-b63d337b] { display: flex; justify-content: center; gap: 12px; margin-top: 10px;
+}
+.ft-buttons button[data-v-b63d337b] {
+  font: 700 15px/27px Arial, 'CVQPG Sans', sans-serif; padding: 0 16px; border: 0; border-radius: 14px; cursor: pointer;
+  background: #e5e7eb; color: var(--muted); transition: background-color 0.15s, color 0.15s;
+}
+.ft-buttons button.on[data-v-b63d337b] { background: var(--accent); color: #fff;
+}

@@ -1,0 +1,57 @@
+
+.movie[data-v-efff7d83] { position: relative; overflow: hidden;
+}
+.movie-media[data-v-efff7d83] { display: block; max-width: none;
+}
+.sg-val[data-v-efff7d83] { display: flex; justify-content: center; gap: 22px; margin-top: 7px; font-size: 15px; font-weight: 700; color: var(--ink); line-height: 18px; font-variant-numeric: tabular-nums;
+}
+.sg-val .grp[data-v-efff7d83] { display: inline-block; white-space: nowrap;
+}
+.sg-val .grp.g[data-v-efff7d83] { width: 92px;
+}  /* widest measured "γ = +101 m⁻¹" ≈ 88 px */
+.sg-val .grp.f[data-v-efff7d83] { width: 98px;
+}  /* widest "f = −1000 mm" / "f = +90.9 mm" ≈ 91–93 px */
+.sg-row[data-v-efff7d83] { display: flex; align-items: flex-start; gap: 13px; margin-top: 10px;
+}
+.sg-mid[data-v-efff7d83] { flex: 1;
+}
+.sg-track[data-v-efff7d83] { position: relative; margin: 0 6.5px; height: 6px; border-radius: 3px; background: #d1d5db;
+}
+.sg-fill[data-v-efff7d83] { position: absolute; top: 0; bottom: 0; border-radius: 3px; background: var(--accent);
+}
+.sg-knob[data-v-efff7d83] { position: absolute; top: 50%; width: 13px; height: 13px; margin: -6.5px 0 0 -6.5px; border-radius: 50%; background: var(--accent);
+}
+.sg-lab[data-v-efff7d83] { display: grid; grid-template-columns: 1fr auto 1fr; margin-top: 6px; margin-inline: 0; font-size: 13px; font-weight: 700; color: var(--foot); line-height: 16px;
+}
+.sg-lab span[data-v-efff7d83]:last-child { text-align: right;
+}
+.sg-z[data-v-efff7d83] { position: absolute; top: 7px; display: flex; align-items: center; gap: 3px; color: #fff; font-size: 15px; font-weight: 700; font-style: italic; line-height: 1; filter: drop-shadow(0 0 1.5px rgba(0, 0, 0, 0.9)); pointer-events: none;
+}
+.sg-z svg[data-v-efff7d83] { display: block; overflow: visible;
+}
+.sg-z0[data-v-efff7d83] { position: absolute; top: 0; margin-left: -1px; overflow: visible; filter: drop-shadow(0 0 1.5px rgba(0, 0, 0, 0.9)); pointer-events: none;
+}
+.sg-z0 line[data-v-efff7d83] { stroke: #fff; stroke-width: 1.6; stroke-dasharray: 4 3;
+}
+.sg-z path[data-v-efff7d83] { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+}
+
+.movie[data-v-39f2a251] {
+  overflow: hidden;
+  margin: 0 auto;
+}
+.movie-media[data-v-39f2a251] {
+  display: block;
+  max-width: none;
+}
+
+.tl-host { position: relative;
+}
+.tl-svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none;
+}
+.tl-svg g { transition: opacity 0.4s ease;
+}
+.tl-svg path { fill: none; stroke: var(--accent); stroke-width: 1.2;
+}
+.tl-svg circle { fill: var(--accent);
+}

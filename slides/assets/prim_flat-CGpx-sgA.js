@@ -1,0 +1,1 @@
+var e=`/complex-valued-quadratic-phase-gaussian/slides/images/figures/prim_flat.png`;export{e as t};
